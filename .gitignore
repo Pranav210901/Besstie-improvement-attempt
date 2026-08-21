@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+artifacts/
+.streamlit/secrets.toml
+
+# internal working documents - scaffolding, not portfolio material
+SCOPE.md
+# local runner scripts - they contain machine-specific absolute paths
+bin/
+# the BESSTIE dataset is not redistributed here; the loader fetches it from the Hub
+official/data/

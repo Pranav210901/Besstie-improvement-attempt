@@ -1,0 +1,90 @@
+{
+  "config": "tuned",
+  "base_model": "microsoft/phi-2",
+  "task": "sarcasm",
+  "hyperparameters": {
+    "learning_rate": 0.0002,
+    "class_weighted": true,
+    "epochs": 5,
+    "lora_r": 8,
+    "lora_alpha": 16
+  },
+  "seeds": [
+    42,
+    123
+  ],
+  "majority_baseline_macro_f1": {
+    "en-UK": 0.48,
+    "en-AU": 0.414,
+    "en-IN": 0.482,
+    "pooled": 0.4624
+  },
+  "macro_f1": {
+    "en-UK": {
+      "en-UK": 0.684,
+      "en-AU": 0.607,
+      "en-IN": 0.578
+    },
+    "en-AU": {
+      "en-UK": 0.601,
+      "en-AU": 0.746,
+      "en-IN": 0.5
+    },
+    "en-IN": {
+      "en-UK": 0.624,
+      "en-AU": 0.535,
+      "en-IN": 0.609
+    }
+  },
+  "sarcasm_precision": {
+    "en-UK": {
+      "en-UK": 0.345,
+      "en-AU": 0.544,
+      "en-IN": 0.182
+    },
+    "en-AU": {
+      "en-UK": 0.222,
+      "en-AU": 0.599,
+      "en-IN": 0.134
+    },
+    "en-IN": {
+      "en-UK": 0.361,
+      "en-AU": 0.637,
+      "en-IN": 0.239
+    }
+  },
+  "sarcasm_recall": {
+    "en-UK": {
+      "en-UK": 0.575,
+      "en-AU": 0.311,
+      "en-IN": 0.429
+    },
+    "en-AU": {
+      "en-UK": 0.915,
+      "en-AU": 0.73,
+      "en-IN": 0.741
+    },
+    "en-IN": {
+      "en-UK": 0.255,
+      "en-AU": 0.148,
+      "en-IN": 0.366
+    }
+  },
+  "sarcasm_f1": {
+    "en-UK": {
+      "en-UK": 0.431,
+      "en-AU": 0.396,
+      "en-IN": 0.254
+    },
+    "en-AU": {
+      "en-UK": 0.357,
+      "en-AU": 0.658,
+      "en-IN": 0.226
+    },
+    "en-IN": {
+      "en-UK": 0.295,
+      "en-AU": 0.239,
+      "en-IN": 0.287
+    }
+  }
+}

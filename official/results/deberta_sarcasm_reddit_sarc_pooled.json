@@ -1,0 +1,562 @@
+{
+  "experiment": "deberta_sarcasm_reddit_sarc_pooled",
+  "task": "Sarcasm",
+  "subset": "reddit",
+  "seeds": [
+    42,
+    123,
+    456,
+    789,
+    2024
+  ],
+  "dataset": "unswnlporg/BESSTIE",
+  "evaluated_on": "official validation split (their test split is withheld)",
+  "threshold_selection": "macro-F1 on a 15% slice held out of train",
+  "trained_on": "reddit subset only (matches the paper's per-subset splits)",
+  "cells": {
+    "pooled": {
+      "en-UK": [
+        {
+          "macro_f1": 0.697910447761194,
+          "accuracy": 0.7608695652173914,
+          "per_class": {
+            "0": {
+              "precision": 0.9032258064516129,
+              "recall": 0.7777777777777778,
+              "f1": 0.835820895522388,
+              "support": 108
+            },
+            "1": {
+              "precision": 0.4666666666666667,
+              "recall": 0.7,
+              "f1": 0.56,
+              "support": 30
+            }
+          },
+          "majority_macro_f1": 0.43902439024390244,
+          "lift_over_majority": 0.2588860575172916,
+          "macro_f1_ci": [
+            0.6122558201766123,
+            0.7821052631578947
+          ],
+          "n": 138,
+          "positive_rate": 0.21739130434782608,
+          "meta": {
+            "train_variety": "pooled",
+            "test_variety": "en-UK",
+            "seed_used": 42,
+            "threshold": 0.37999999999999995,
+            "tuning_macro_f1": 0.7005893668969012,
+            "subset": "reddit"
+          }
+        },
+        {
+          "macro_f1": 0.6847875742348104,
+          "accuracy": 0.7463768115942029,
+          "per_class": {
+            "0": {
+              "precision": 0.9010989010989011,
+              "recall": 0.7592592592592593,
+              "f1": 0.8241206030150754,
+              "support": 108
+            },
+            "1": {
+              "precision": 0.44680851063829785,
+              "recall": 0.7,
+              "f1": 0.5454545454545454,
+              "support": 30
+            }
+          },
+          "majority_macro_f1": 0.43902439024390244,
+          "lift_over_majority": 0.24576318399090796,
+          "macro_f1_ci": [
+            0.5950963385811954,
+            0.767401211061864
+          ],
+          "n": 138,
+          "positive_rate": 0.21739130434782608,
+          "meta": {
+            "train_variety": "pooled",
+            "test_variety": "en-UK",
+            "seed_used": 123,
+            "threshold": 0.6799999999999999,
+            "tuning_macro_f1": 0.7111726046350744,
+            "subset": "reddit"
+          }
+        },
+        {
+          "macro_f1": 0.6719141553685022,
+          "accuracy": 0.7318840579710145,
+          "per_class": {
+            "0": {
+              "precision": 0.898876404494382,
+              "recall": 0.7407407407407407,
+              "f1": 0.8121827411167513,
+              "support": 108
+            },
+            "1": {
+              "precision": 0.42857142857142855,
+              "recall": 0.7,
+              "f1": 0.5316455696202531,
+              "support": 30
+            }
+          },
+          "majority_macro_f1": 0.43902439024390244,
+          "lift_over_majority": 0.23288976512459975,
+          "macro_f1_ci": [
+            0.5845410628019323,
+            0.755718954248366
+          ],
+          "n": 138,
+          "positive_rate": 0.21739130434782608,
+          "meta": {
+            "train_variety": "pooled",
+            "test_variety": "en-UK",
+            "seed_used": 456,
+            "threshold": 0.25999999999999995,
+            "tuning_macro_f1": 0.71065753887762,
+            "subset": "reddit"
+          }
+        },
+        {
+          "macro_f1": 0.7128987517337031,
+          "accuracy": 0.782608695652174,
+          "per_class": {
+            "0": {
+              "precision": 0.8979591836734694,
+              "recall": 0.8148148148148148,
+              "f1": 0.8543689320388349,
+              "support": 108
+            },
+            "1": {
+              "precision": 0.5,
+              "recall": 0.6666666666666666,
+              "f1": 0.5714285714285714,
+              "support": 30
+            }
+          },
+          "majority_macro_f1": 0.43902439024390244,
+          "lift_over_majority": 0.27387436148980066,
+          "macro_f1_ci": [
+            0.6216258741258741,
+            0.7928604059257326
+          ],
+          "n": 138,
+          "positive_rate": 0.21739130434782608,
+          "meta": {
+            "train_variety": "pooled",
+            "test_variety": "en-UK",
+            "seed_used": 789,
+            "threshold": 0.4699999999999999,
+            "tuning_macro_f1": 0.7086071568071208,
+            "subset": "reddit"
+          }
+        },
+        {
+          "macro_f1": 0.6702508960573477,
+          "accuracy": 0.7101449275362319,
+          "per_class": {
+            "0": {
+              "precision": 0.9358974358974359,
+              "recall": 0.6759259259259259,
+              "f1": 0.7849462365591398,
+              "support": 108
+            },
+            "1": {
+              "precision": 0.4166666666666667,
+              "recall": 0.8333333333333334,
+              "f1": 0.5555555555555556,
+              "support": 30
+            }
+          },
+          "majority_macro_f1": 0.43902439024390244,
+          "lift_over_majority": 0.23122650581344523,
+          "macro_f1_ci": [
+            0.5832423054680974,
+            0.7511874348994024
+          ],
+          "n": 138,
+          "positive_rate": 0.21739130434782608,
+          "meta": {
+            "train_variety": "pooled",
+            "test_variety": "en-UK",
+            "seed_used": 2024,
+            "threshold": 0.33999999999999997,
+            "tuning_macro_f1": 0.6873546991168775,
+            "subset": "reddit"
+          }
+        }
+      ],
+      "en-AU": [
+        {
+          "macro_f1": 0.6947743249940346,
+          "accuracy": 0.7136929460580913,
+          "per_class": {
+            "0": {
+              "precision": 0.7160493827160493,
+              "recall": 0.8345323741007195,
+              "f1": 0.770764119601329,
+              "support": 139
+            },
+            "1": {
+              "precision": 0.7088607594936709,
+              "recall": 0.5490196078431373,
+              "f1": 0.6187845303867403,
+              "support": 102
+            }
+          },
+          "majority_macro_f1": 0.36578947368421055,
+          "lift_over_majority": 0.328984851309824,
+          "macro_f1_ci": [
+            0.635141152373319,
+            0.7544688339353525
+          ],
+          "n": 241,
+          "positive_rate": 0.42323651452282157,
+          "meta": {
+            "train_variety": "pooled",
+            "test_variety": "en-AU",
+            "seed_used": 42,
+            "threshold": 0.37999999999999995,
+            "tuning_macro_f1": 0.7005893668969012,
+            "subset": "reddit"
+          }
+        },
+        {
+          "macro_f1": 0.6985588688480014,
+          "accuracy": 0.7136929460580913,
+          "per_class": {
+            "0": {
+              "precision": 0.7243589743589743,
+              "recall": 0.8129496402877698,
+              "f1": 0.7661016949152543,
+              "support": 139
+            },
+            "1": {
+              "precision": 0.6941176470588235,
+              "recall": 0.5784313725490197,
+              "f1": 0.6310160427807486,
+              "support": 102
+            }
+          },
+          "majority_macro_f1": 0.36578947368421055,
+          "lift_over_majority": 0.3327693951637909,
+          "macro_f1_ci": [
+            0.6380586080586081,
+            0.7574628276484777
+          ],
+          "n": 241,
+          "positive_rate": 0.42323651452282157,
+          "meta": {
+            "train_variety": "pooled",
+            "test_variety": "en-AU",
+            "seed_used": 123,
+            "threshold": 0.6799999999999999,
+            "tuning_macro_f1": 0.7111726046350744,
+            "subset": "reddit"
+          }
+        },
+        {
+          "macro_f1": 0.7110941586748039,
+          "accuracy": 0.7261410788381742,
+          "per_class": {
+            "0": {
+              "precision": 0.732484076433121,
+              "recall": 0.8273381294964028,
+              "f1": 0.777027027027027,
+              "support": 139
+            },
+            "1": {
+              "precision": 0.7142857142857143,
+              "recall": 0.5882352941176471,
+              "f1": 0.6451612903225806,
+              "support": 102
+            }
+          },
+          "majority_macro_f1": 0.36578947368421055,
+          "lift_over_majority": 0.3453046849905933,
+          "macro_f1_ci": [
+            0.651179620784484,
+            0.7673054070112895
+          ],
+          "n": 241,
+          "positive_rate": 0.42323651452282157,
+          "meta": {
+            "train_variety": "pooled",
+            "test_variety": "en-AU",
+            "seed_used": 456,
+            "threshold": 0.25999999999999995,
+            "tuning_macro_f1": 0.71065753887762,
+            "subset": "reddit"
+          }
+        },
+        {
+          "macro_f1": 0.6971466587817858,
+          "accuracy": 0.7178423236514523,
+          "per_class": {
+            "0": {
+              "precision": 0.7151515151515152,
+              "recall": 0.8489208633093526,
+              "f1": 0.7763157894736842,
+              "support": 139
+            },
+            "1": {
+              "precision": 0.7236842105263158,
+              "recall": 0.5392156862745098,
+              "f1": 0.6179775280898876,
+              "support": 102
+            }
+          },
+          "majority_macro_f1": 0.36578947368421055,
+          "lift_over_majority": 0.3313571850975753,
+          "macro_f1_ci": [
+            0.6364224137931034,
+            0.7571658768595069
+          ],
+          "n": 241,
+          "positive_rate": 0.42323651452282157,
+          "meta": {
+            "train_variety": "pooled",
+            "test_variety": "en-AU",
+            "seed_used": 789,
+            "threshold": 0.4699999999999999,
+            "tuning_macro_f1": 0.7086071568071208,
+            "subset": "reddit"
+          }
+        },
+        {
+          "macro_f1": 0.7055824082434801,
+          "accuracy": 0.7136929460580913,
+          "per_class": {
+            "0": {
+              "precision": 0.7464788732394366,
+              "recall": 0.762589928057554,
+              "f1": 0.7544483985765125,
+              "support": 139
+            },
+            "1": {
+              "precision": 0.6666666666666666,
+              "recall": 0.6470588235294118,
+              "f1": 0.6567164179104478,
+              "support": 102
+            }
+          },
+          "majority_macro_f1": 0.36578947368421055,
+          "lift_over_majority": 0.3397929345592695,
+          "macro_f1_ci": [
+            0.6450734738800471,
+            0.7611231675076038
+          ],
+          "n": 241,
+          "positive_rate": 0.42323651452282157,
+          "meta": {
+            "train_variety": "pooled",
+            "test_variety": "en-AU",
+            "seed_used": 2024,
+            "threshold": 0.33999999999999997,
+            "tuning_macro_f1": 0.6873546991168775,
+            "subset": "reddit"
+          }
+        }
+      ],
+      "en-IN": [
+        {
+          "macro_f1": 0.6625405246094901,
+          "accuracy": 0.8034934497816594,
+          "per_class": {
+            "0": {
+              "precision": 0.9120879120879121,
+              "recall": 0.8512820512820513,
+              "f1": 0.8806366047745358,
+              "support": 195
+            },
+            "1": {
+              "precision": 0.3829787234042553,
+              "recall": 0.5294117647058824,
+              "f1": 0.4444444444444444,
+              "support": 34
+            }
+          },
+          "majority_macro_f1": 0.45990566037735847,
+          "lift_over_majority": 0.20263486423213162,
+          "macro_f1_ci": [
+            0.5809002916179974,
+            0.7375859434682963
+          ],
+          "n": 229,
+          "positive_rate": 0.14847161572052403,
+          "meta": {
+            "train_variety": "pooled",
+            "test_variety": "en-IN",
+            "seed_used": 42,
+            "threshold": 0.37999999999999995,
+            "tuning_macro_f1": 0.7005893668969012,
+            "subset": "reddit"
+          }
+        },
+        {
+          "macro_f1": 0.6600539811066126,
+          "accuracy": 0.8078602620087336,
+          "per_class": {
+            "0": {
+              "precision": 0.9081081081081082,
+              "recall": 0.8615384615384616,
+              "f1": 0.8842105263157894,
+              "support": 195
+            },
+            "1": {
+              "precision": 0.38636363636363635,
+              "recall": 0.5,
+              "f1": 0.4358974358974359,
+              "support": 34
+            }
+          },
+          "majority_macro_f1": 0.45990566037735847,
+          "lift_over_majority": 0.20014832072925415,
+          "macro_f1_ci": [
+            0.5809002916179974,
+            0.737314439946019
+          ],
+          "n": 229,
+          "positive_rate": 0.14847161572052403,
+          "meta": {
+            "train_variety": "pooled",
+            "test_variety": "en-IN",
+            "seed_used": 123,
+            "threshold": 0.6799999999999999,
+            "tuning_macro_f1": 0.7111726046350744,
+            "subset": "reddit"
+          }
+        },
+        {
+          "macro_f1": 0.638163398085324,
+          "accuracy": 0.777292576419214,
+          "per_class": {
+            "0": {
+              "precision": 0.9090909090909091,
+              "recall": 0.8205128205128205,
+              "f1": 0.862533692722372,
+              "support": 195
+            },
+            "1": {
+              "precision": 0.33962264150943394,
+              "recall": 0.5294117647058824,
+              "f1": 0.41379310344827586,
+              "support": 34
+            }
+          },
+          "majority_macro_f1": 0.45990566037735847,
+          "lift_over_majority": 0.1782577377079655,
+          "macro_f1_ci": [
+            0.5607015620718004,
+            0.7122560695161597
+          ],
+          "n": 229,
+          "positive_rate": 0.14847161572052403,
+          "meta": {
+            "train_variety": "pooled",
+            "test_variety": "en-IN",
+            "seed_used": 456,
+            "threshold": 0.25999999999999995,
+            "tuning_macro_f1": 0.71065753887762,
+            "subset": "reddit"
+          }
+        },
+        {
+          "macro_f1": 0.6704087507196315,
+          "accuracy": 0.8253275109170306,
+          "per_class": {
+            "0": {
+              "precision": 0.9057591623036649,
+              "recall": 0.8871794871794871,
+              "f1": 0.8963730569948186,
+              "support": 195
+            },
+            "1": {
+              "precision": 0.42105263157894735,
+              "recall": 0.47058823529411764,
+              "f1": 0.4444444444444444,
+              "support": 34
+            }
+          },
+          "majority_macro_f1": 0.45990566037735847,
+          "lift_over_majority": 0.210503090342273,
+          "macro_f1_ci": [
+            0.5855203619909503,
+            0.747411492616972
+          ],
+          "n": 229,
+          "positive_rate": 0.14847161572052403,
+          "meta": {
+            "train_variety": "pooled",
+            "test_variety": "en-IN",
+            "seed_used": 789,
+            "threshold": 0.4699999999999999,
+            "tuning_macro_f1": 0.7086071568071208,
+            "subset": "reddit"
+          }
+        },
+        {
+          "macro_f1": 0.6226391177589048,
+          "accuracy": 0.7161572052401747,
+          "per_class": {
+            "0": {
+              "precision": 0.9391891891891891,
+              "recall": 0.7128205128205128,
+              "f1": 0.8104956268221575,
+              "support": 195
+            },
+            "1": {
+              "precision": 0.30864197530864196,
+              "recall": 0.7352941176470589,
+              "f1": 0.43478260869565216,
+              "support": 34
+            }
+          },
+          "majority_macro_f1": 0.45990566037735847,
+          "lift_over_majority": 0.16273345738154632,
+          "macro_f1_ci": [
+            0.5515265196119368,
+            0.6898997229671365
+          ],
+          "n": 229,
+          "positive_rate": 0.14847161572052403,
+          "meta": {
+            "train_variety": "pooled",
+            "test_variety": "en-IN",
+            "seed_used": 2024,
+            "threshold": 0.33999999999999997,
+            "tuning_macro_f1": 0.6873546991168775,
+            "subset": "reddit"
+          }
+        }
+      ]
+    }
+  },
+  "training_mode": "pooled",
+  "summary": {
+    "pooled": {
+      "en-UK": {
+        "macro_f1_mean": 0.6875523650311115,
+        "macro_f1_std": 0.018036544118606102,
+        "sarcasm_f1_mean": 0.552816848411785,
+        "sarcasm_f1_std": 0.015065863464427948,
+        "majority_macro_f1": 0.43902439024390244
+      },
+      "en-AU": {
+        "macro_f1_mean": 0.7014312839084211,
+        "macro_f1_std": 0.006736595296194983,
+        "sarcasm_f1_mean": 0.633931161898081,
+        "sarcasm_f1_std": 0.01686505613149833,
+        "majority_macro_f1": 0.36578947368421055
+      },
+      "en-IN": {
+        "macro_f1_mean": 0.6507611544559926,
+        "macro_f1_std": 0.0197527886694361,
+        "sarcasm_f1_mean": 0.4346724073860505,
+        "sarcasm_f1_std": 0.01253438858350862,
+        "majority_macro_f1": 0.45990566037735847
+      }
+    }
+  }
+}
