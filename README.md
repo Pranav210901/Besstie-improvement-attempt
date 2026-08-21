@@ -163,6 +163,11 @@ while the container warms.
 
 **[Try it live](https://besstie-dialect-robustness.streamlit.app)** — or run it locally:
 
+The app runs **both** classifiers on every input, because a sentence has a sentiment *and*
+a sarcasm status; they are not alternatives. It optionally adds a 7-way emotion breakdown
+from `j-hartmann/emotion-english-distilroberta-base` — a third-party model, not trained
+here and not part of the benchmark.
+
 ```bash
 streamlit run app/streamlit_app.py
 ```
