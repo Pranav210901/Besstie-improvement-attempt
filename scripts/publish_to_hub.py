@@ -116,7 +116,7 @@ Sarcasm is evaluated on the Reddit subset only, matching the benchmark's protoco
 - Trained on Reddit comments and Google reviews; other domains are out of distribution.
 
 Code, full results and reproduction steps:
-https://github.com/Pranav210901/Besstie-improvement-attempt
+https://github.com/Pranav210901/BESSTIE-Dialect-Robustness
 """
 
 def main() -> int:

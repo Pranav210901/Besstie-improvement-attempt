@@ -24,4 +24,4 @@ deployed model faces. The benchmark results are in-dialect and therefore higher;
 of numbers are in the repository.
 
 Code, full results and reproduction steps:
-https://github.com/Pranav210901/Besstie-improvement-attempt
+https://github.com/Pranav210901/BESSTIE-Dialect-Robustness
