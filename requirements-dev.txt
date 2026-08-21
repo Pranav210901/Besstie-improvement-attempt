@@ -1,0 +1,2 @@
+# Full project dependencies for running experiments (not needed to serve the app).
+-e .[test]

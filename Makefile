@@ -2,7 +2,10 @@ PYTHON ?= python
 export PYTHONPATH := src
 export HF_HOME ?= $(HOME)/.cache/huggingface
 
-.PHONY: test benchmark tables app clean
+.PHONY: install test benchmark tables app clean
+install:
+	$(PYTHON) -m pip install -r requirements-dev.txt
+
 test:
 	$(PYTHON) -m pytest -q
 
