@@ -161,7 +161,7 @@ Measured latency: **22 ms** warm inference, **1.2 s** to load the model once per
 (`@st.cache_resource`). The only meaningful wait is the first visitor's model download
 while the container warms.
 
-**[Try it live](https://besstie-dialect-robustness.streamlit.app)** — or run it locally:
+**[Try it live](https://besstie-dialect-robustness-i2jvuedl3fkuxhpsjkmdlh.streamlit.app/)** — or run it locally:
 
 The app runs **both** classifiers on every input, because a sentence has a sentiment *and*
 a sarcasm status; they are not alternatives. It optionally adds a 7-way emotion breakdown

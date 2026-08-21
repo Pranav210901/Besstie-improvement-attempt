@@ -106,7 +106,6 @@ st.title("Dialect-aware text classification")
 st.caption(
     "Sarcasm and sentiment across British, Australian and Indian English. "
     "Both run on every input — a sentence has a sentiment *and* a sarcasm status, "
-    "they are not alternatives."
 )
 
 if "text" not in st.session_state:
