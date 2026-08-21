@@ -176,9 +176,6 @@ Deployed on Streamlit Community Cloud from `app/streamlit_app.py`, loading weigh
 the Hub. `requirements.txt` is CPU-only and minimal for that reason; use
 `requirements-dev.txt` to install the full experiment stack.
 
-(`space/` holds an equivalent Hugging Face Space setup. It is unused: Docker Spaces now
-require a PRO subscription, while static Spaces cannot run Python.)
-
 ## Reproduce
 
 ```bash
