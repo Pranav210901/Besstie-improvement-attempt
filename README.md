@@ -1,5 +1,7 @@
 # Dialect-robust sarcasm and sentiment classification on BESSTIE
 
+[![Open in Spaces](https://img.shields.io/badge/%F0%9F%A4%97%20Try%20it-Hugging%20Face%20Space-blue)](https://huggingface.co/spaces/ppokhrel2109/besstie-dialect-classifier)
+
 Sarcasm and sentiment classification across three varieties of English: Australian
 (en-AU), British (en-UK) and Indian (en-IN). Evaluated on the
 [BESSTIE benchmark](https://aclanthology.org/2025.findings-acl.1049/) (Srirag et al.,
@@ -159,9 +161,16 @@ Measured latency: **22 ms** warm inference, **1.2 s** to load the model once per
 (`@st.cache_resource`). The only meaningful wait is the first visitor's model download
 while the container warms.
 
+**[Try it live](https://huggingface.co/spaces/ppokhrel2109/besstie-dialect-classifier)** —
+or run it locally:
+
 ```bash
 streamlit run app/streamlit_app.py
 ```
+
+`space/` holds a deployable copy for Hugging Face Spaces: the same app, a CPU-only
+requirements file (the serving path needs none of the training stack, and the default
+`torch` wheel would pull ~2.5 GB of CUDA libraries), and `push_space.sh` to publish it.
 
 ## Reproduce
 
